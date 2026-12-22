@@ -50,10 +50,15 @@
           ]
         },
         "hasPart": [
+          { "@type": "CollectionPage", "name": "Библиотека материалов", "url": "https://github.com/NELKIO/presentations" },
+          { "@type": "SoftwareSourceCode", "name": "hostless", "url": "https://nelkio.github.io/hostless/", "codeRepository": "https://github.com/NELKIO/hostless", "programmingLanguage": "TypeScript" },
+          { "@type": "SoftwareApplication", "name": "Open AGManager", "url": "https://github.com/NELKIO/open-agmanager", "operatingSystem": "macOS", "applicationCategory": "DeveloperApplication" },
+          { "@type": "VideoGame", "name": "Академия Лупродо", "url": "https://nelkio.github.io/dnd-luprodo-game/" },
           { "@type": "VideoGame", "name": "Influence Web", "url": "https://nelkio.github.io/influence-web/" },
           { "@type": "VideoGame", "name": "Фудрадар", "url": "https://nelkio.github.io/RU-Fast-Food-Locator-Game/" },
           { "@type": "VideoGame", "name": "Hexlume", "url": "https://nelkio.github.io/hexceed-web/" },
-          { "@type": "WebApplication", "name": "WinPaint", "url": "https://nelkio.github.io/WinPaint/", "applicationCategory": "MultimediaApplication" }
+          { "@type": "WebApplication", "name": "WinPaint", "url": "https://nelkio.github.io/WinPaint/", "applicationCategory": "MultimediaApplication" },
+          { "@type": "WebApplication", "name": "Расписание ВШЭ", "url": "https://nelkio.github.io/ami-26-27-raspisanie/", "applicationCategory": "EducationalApplication" }
         ]
       }
     </script>
@@ -928,6 +933,34 @@
       // Projects appear in this order.
       const PROJECTS = [
         {
+          title: 'Библиотека материалов',
+          desc: 'Мои соревнования, презентации и задачи',
+          url: 'https://github.com/NELKIO/presentations',
+          cover: 'covers/materials.svg',
+        },
+        {
+          title: 'hostless',
+          desc: 'Библиотека для P2P-игр без своего сервера. Добавляет мультиплеер даже на GitHub Pages.',
+          url: 'https://nelkio.github.io/hostless/',
+          repo: 'https://github.com/NELKIO/hostless',
+          cover: 'covers/hostless.svg',
+        },
+        {
+          title: 'Open AGManager',
+          desc: 'Нативное macOS-приложение: менеджер аккаунтов Antigravity, локальный AI-прокси с графиками и патчер бинарников.',
+          url: 'https://github.com/NELKIO/open-agmanager',
+          cover: 'covers/open-agmanager.jpg',
+          pos: 'center top',
+        },
+        {
+          title: 'Академия Лупродо',
+          desc: 'Как Baldur’s Gate 3, только в браузере: полностью перенесённое D&D 2024.',
+          url: 'https://nelkio.github.io/dnd-luprodo-game/',
+          repo: 'https://github.com/NELKIO/dnd-luprodo-game',
+          cover: 'covers/dnd-luprodo.jpg',
+          pos: 'center 38%',
+        },
+        {
           title: 'Influence Web',
           desc: '«Влияние» в браузере: стратегия о захвате территории. Боты, дуэли, карта дня.',
           url: 'https://nelkio.github.io/influence-web/',
@@ -960,17 +993,12 @@
           pos: 'center top', // keep the ribbon in view
         },
         {
-          title: 'hostless',
-          desc: 'Библиотека для P2P-игр без своего сервера. Добавляет мультиплеер даже на GitHub Pages.',
-          url: 'https://nelkio.github.io/hostless/',
-          repo: 'https://github.com/NELKIO/hostless',
-          cover: 'covers/hostless.svg',
-        },
-        {
-          title: 'Библиотека материалов',
-          desc: 'Мои презентации',
-          url: 'https://github.com/NELKIO/presentations',
-          cover: 'covers/materials.svg',
+          title: 'Расписание ВШЭ',
+          desc: 'Расписание 1 курса ПМИ и матфака ВШЭ: тянется напрямую из общих Google-таблиц факультетов.',
+          url: 'https://nelkio.github.io/ami-26-27-raspisanie/',
+          repo: 'https://github.com/NELKIO/ami-26-27-raspisanie',
+          cover: 'covers/raspisanie.jpg',
+          pos: 'center top',
         },
       ];
 
@@ -1029,12 +1057,15 @@
     </script>
     <noscript>
       <p style="padding: 0 20px">
+        <a href="https://github.com/NELKIO/presentations">Библиотека материалов</a> ·
+        <a href="https://nelkio.github.io/hostless/">hostless</a> ·
+        <a href="https://github.com/NELKIO/open-agmanager">Open AGManager</a> ·
+        <a href="https://nelkio.github.io/dnd-luprodo-game/">Академия Лупродо</a> ·
         <a href="https://nelkio.github.io/influence-web/">Influence Web</a> ·
         <a href="https://nelkio.github.io/RU-Fast-Food-Locator-Game/">Фудрадар</a> ·
         <a href="https://nelkio.github.io/hexceed-web/">Hexlume</a> ·
         <a href="https://nelkio.github.io/WinPaint/">WinPaint</a> ·
-        <a href="https://nelkio.github.io/hostless/">hostless</a> ·
-        <a href="https://github.com/NELKIO/presentations">Библиотека материалов</a>
+        <a href="https://nelkio.github.io/ami-26-27-raspisanie/">Расписание ВШЭ</a>
       </p>
     </noscript>
   </body>
