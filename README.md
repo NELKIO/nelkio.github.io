@@ -2,7 +2,7 @@
 
 https://nelkio.github.io/
 
-- [Библиотека материалов](https://github.com/NELKIO/presentations)
+- [Библиотека материалов](https://nelkio.github.io/presentations/)
 - [hostless](https://nelkio.github.io/hostless/)
 - [Open AGManager](https://github.com/NELKIO/open-agmanager)
 - [Академия Лупродо](https://nelkio.github.io/dnd-luprodo-game/)
