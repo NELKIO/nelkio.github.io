@@ -178,6 +178,7 @@
       }
 
       .cover {
+        flex: none;
         height: 168px;
         background-size: cover;
         background-position: center;
@@ -185,12 +186,12 @@
       }
 
       .body {
+        flex: 1;
         display: flex;
-        align-items: flex-end;
+        align-items: flex-start;
         justify-content: space-between;
         gap: 16px;
         padding: 18px 20px 20px;
-        margin-top: auto;
       }
 
       .title {
@@ -210,6 +211,7 @@
 
       .go {
         flex: none;
+        align-self: flex-end;
         width: 48px;
         height: 48px;
         border-radius: 14px;
@@ -947,7 +949,7 @@
         },
         {
           title: 'Open AGManager',
-          desc: 'Нативное macOS-приложение: менеджер аккаунтов Antigravity, локальный AI-прокси с графиками и патчер бинарников.',
+          desc: 'macOS-менеджер аккаунтов Antigravity, локальный AI-прокси с графиками и патчер бинарников.',
           url: 'https://github.com/NELKIO/open-agmanager',
           cover: 'covers/open-agmanager.jpg',
           pos: 'center top',
